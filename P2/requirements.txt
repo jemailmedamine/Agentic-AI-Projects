@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+langchain-core
+langchain-nvidia-ai-endpoints
+pydantic>=2.0
+python-dotenv  # optionnel : pour charger la clé depuis .env

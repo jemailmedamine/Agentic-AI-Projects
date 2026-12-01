@@ -1,0 +1,19 @@
+name: sentiment_app
+description: Interface Flutter moderne pour analyse de sentiment avec NVIDIA Nemotron
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  flutter_dotenv: ^5.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,9 @@
+langchain
+langchain-core
+langchain-nvidia-ai-endpoints
+fastapi
+uvicorn[standard]
+streamlit
+requests
+python-dotenv
+pydantic
